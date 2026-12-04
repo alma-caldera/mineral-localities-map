@@ -14,16 +14,18 @@ Aufbau einer digitalen Arbeits- und Orientierungskarte für geologische bzw. min
 
 ## Methodik & Tools
 * **Software:** QGIS 3.x
-* **Koordinatenbezugssystem (KBS):** EPSG:25832 (ETRS89 / UTM zone 32N)
+* **Koordinatenbezugssystem (KBS):** EPSG:25832 (ETRS89/UTM zone 32N)
 * **Workflow:**
   1. Einbindung und Überlagerung topographischer und geologischer Geodaten
   2. Digitalisierung und laufende Aktualisierung von Such- und Fundflächen nach Geländebegehungen
   3. Export georeferenzierter Kartenausschnitte (inkl. World File `.pgw`) für die Orientierung
 
 ## Datenquellen & Hinweise
-* **Geodaten:** [z. B. Open.NRW / Geologischer Dienst NRW / OpenStreetMap]
+* **Geodaten:** [Open.NRW/Geologischer Dienst NRW/OpenStreetMap]
 * **Räumliche Abdeckung:** Fokus auf Nordrhein-Westfalen (Landesdaten enden an der Grenze zu Hessen).
 * **Standortschutz:** Exakte Punktkoordinaten sensibler Fundstellen werden aus Gründen des Natur- und Standortschutzes als generalisierte Suchflächen dargestellt.
 
+* [QGIS-Projektdatei herunterladen (.qgz)](kristall_map_nrw.qgz)
+
 ## Changelog (Auswahl)
-* **12/2026:** Erstveröffentlichung des Repositorys mit Basis-Ausschnitt (Raum Arnsberger Wald / Paderborn / Eggegebirge)
+* **12/2026:** Erstveröffentlichung des Repositorys mit Basis-Ausschnitt (Rätingen/Mühlheim a.d. Ruhr)
