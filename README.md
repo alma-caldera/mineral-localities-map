@@ -5,7 +5,7 @@
 > **Status:** Laufendes Arbeitstool (*Living Map*) – wird fortlaufend nach Wanderungen und Geländebegehungen um neue Fund- und Suchgebiete erweitert.
 
 ## Projektziel
-Aufbau einer digitalen Arbeits- und Orientierungskarte für geologische bzw. mineralogische Wanderungen im Raum **Sauerland / Arnsberger Wald / Paderborner Land (NRW)**. Die Karte verknüpft topographische und geologische Basisdaten mit selbst kartierten Fund- und Suchzonen.
+Aufbau einer digitalen Arbeits- und Orientierungskarte für geologische bzw. mineralogische Wanderungen in **Nordrhein-Westfalen**. Die Karte verknüpft topographische und geologische Basisdaten mit selbst kartierten Fund- und Suchzonen.
 
 ## Inhalt & Layer-Struktur
 * **Basiskarte:** Topographische Übersichtskarte (Gelände, Wege- und Straßennetz)
