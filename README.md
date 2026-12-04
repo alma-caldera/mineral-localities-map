@@ -1,6 +1,6 @@
 # Kristallfundorte NRW – Dynamische Geländekarte (QGIS)
 
-![Kartenausschnitt Kristallfundorte](output/kristall-map.png)
+![Kartenausschnitt Kristallfundorte](github-export.png)
 
 > **Status:** Laufendes Arbeitstool (*Living Map*) – wird fortlaufend nach Wanderungen und Geländebegehungen um neue Fund- und Suchgebiete erweitert.
 
